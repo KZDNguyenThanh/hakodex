@@ -30,7 +30,3 @@ Trái/phải đổi chương, `+`/`-` đổi cỡ chữ, `Esc` về thư viện.
 - [x] Kiểm tra chương mới cho cả thư viện
 - [x] Xuất EPUB
 - [ ] Đóng gói và tự cập nhật
-
-Chỉ dùng cho mục đích cá nhân. Không chia sẻ lại nội dung của tác giả và nhóm dịch.
-
-Giao diện lấy cảm hứng từ [EndfieldHUD](https://github.com/DDDuoDuo/EndfieldHUD), không dùng code hay hình ảnh của dự án đó.
